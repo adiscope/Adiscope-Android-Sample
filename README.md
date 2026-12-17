@@ -1,8 +1,8 @@
 # Adiscope-Android-Sample
-[![GitHub package.json version](https://img.shields.io/badge/Android-5.6.0-blue)](../../releases)
+[![GitHub package.json version](https://img.shields.io/badge/Android-5.6.1-blue)](../../releases)
 [![GitHub package.json version](https://img.shields.io/badge/iOS-5.6.0-blue)](https://github.com/adiscope/Adiscope-iOS-Sample)
-[![GitHub package.json version](https://img.shields.io/badge/Unity-5.6.0-blue)](https://github.com/adiscope/Adiscope-Unity-UPM)
-[![GitHub package.json version](https://img.shields.io/badge/Flutter-5.6.0-blue)](https://pub.dev/packages/adiscope_flutter_plugin)
+[![GitHub package.json version](https://img.shields.io/badge/Unity-5.6.1-blue)](https://github.com/adiscope/Adiscope-Unity-UPM)
+[![GitHub package.json version](https://img.shields.io/badge/Flutter-5.6.1-blue)](https://pub.dev/packages/adiscope_flutter_plugin)
 [![GitHub package.json version](https://img.shields.io/badge/ReactNative-5.3.0-blue)](https://www.npmjs.com/package/@adiscope.ad/adiscope-react-native)
 
 ## Requirements
@@ -31,17 +31,16 @@
 | Chartboost          | 9.14.0          | O          |
 | DT Exchange         | 8.4.7           | O          |
 | InMobi              | 11.5.0          | O          |
-| Ironsource          | 9.6.0           | O          |
 | Liftoff(Vungle)     | 7.7.8           | O          |
 | Line                | 3000.0.1        | O          |
 | Meta(Fan)           | 6.21.0          | O          |
-| Mintegral(Mobvista) | 17.1.51         | O          |
+| Mintegral(Mobvista) | 17.2.31         | O          |
 | Moloco              | 4.8.0           | O          |
 | Ogury               | 6.2.2           | O          |
 | Pangle              | 8.1.0.5         | O          |
 | Pubmatic            | 5.4.1           | O          |
-| TNKPub              | 7.25.05         | -          |
-| Unity Ads           | 4.16.6          | O          |
+| TNKPub              | 7.25.19         | -          |
+| Unity Ads           | 4.22.0          | O          |
 | Verve               | 3.8.1           | O          |
 
 > ⚠️ 애드몹 SDK(`com.google.android.gms:play-services-ads`)를 프로젝트에 이미 포함하고 있는 경우 버전 호환에 유의   
@@ -100,7 +99,6 @@ repositories {
     maven { url "https://artifactory.bidmachine.io/bidmachine" }
     maven { url "https://maven.ogury.co" }
     maven { url "https://dl-maven-android.mintegral.com/repository/mbridge_android_sdk_oversea" }
-    maven { url "https://android-sdk.is.com" }
     maven { url "https://repo.pubmatic.com/artifactory/public-repos" }
     maven { url "https://verve.jfrog.io/artifactory/verve-gradle-release" }
 
@@ -138,7 +136,7 @@ android {
 ```groovy
 dependencies {
     // bom으로 연동 시 어댑터별 버전을 명시하지 않아도 코어 모듈 버전으로 매핑된 버전의 어댑터가 자동으로 연동됨
-    Dependency adiscopeBom = platform("com.nps.adiscope:adiscope-bom:5.6.0")
+    Dependency adiscopeBom = platform("com.nps.adiscope:adiscope-bom:5.6.1")
     implementation adiscopeBom
   
     // [required] adiscope core library
@@ -187,8 +185,8 @@ dependencies {
 ```groovy
 dependencies {
     // [required] adiscope core library
-    implementation "com.nps.adiscope:adiscopeCore:5.6.0"
-    implementation "com.nps.adiscope:adiscopeAndroid:1.2.6"
+    implementation "com.nps.adiscope:adiscopeCore:5.6.1"
+    implementation "com.nps.adiscope:adiscopeAndroid:1.2.7"
 
     // [optional] adiscope video simple integration library
     implementation "com.nps.adiscope:adiscopeWalnut:1.0.0"
@@ -198,7 +196,7 @@ dependencies {
     implementation "com.nps.adiscope:adapter.admob:25.2.0.1"
     
     // bidding adapter
-    implementation "com.nps.adiscope:adapter.max:13.6.2.2"
+    implementation "com.nps.adiscope:adapter.max:13.6.2.3"
 
     // waterfall adapter
     implementation "com.nps.adiscope:adapter.chartboost:9.14.0.1"
@@ -206,7 +204,7 @@ dependencies {
     implementation "com.nps.adiscope:adapter.vungle:7.7.8.0"
 
     // direct sold adapter
-    implementation "com.nps.adiscope:adapter.tnkpub:7.25.05.1"
+    implementation "com.nps.adiscope:adapter.tnkpub:7.25.19.0"
 }
 ```
 <br/>

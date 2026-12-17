@@ -8,6 +8,7 @@ API Reference
       - [setUserIdChild](#setuseridchild)
       - [setUserId](#setuserid)
       - [setRewardedCheckParam](#setrewardedcheckparam)
+      - [setMetadata](#setmetadata)
       - [getUnitStatus](#getunitstatus)
       - [getSDKVersion](#getsdkversion)
       - [getNetworksVersions](#getnetworksversions)
@@ -91,6 +92,8 @@ public class AdiscopeSdk {
     public static OptionSetter getOptionSetterInstance(Activity activity)
 
     public static void setRewardedCheckParam(String param)
+
+    public static void setMetadata(String data)
 }
 
 public interface AdiscopeInitializeListener {
@@ -202,6 +205,19 @@ public static void setRewardedCheckParam(String param)
 * customData은 내부 설정 후 사용 가능. 담당자에게 요청 부탁드립니다.
 > ⚠️ param은 Base64 Encoded(UTF8) 처리 후 1000자내로 설정 해 주시기 바랍니다.
 
+
+<br/>
+
+#### setMetadata
+```java
+public static void setMetadata(String data)
+```
+
+| Parameters |                  |
+|------------|------------------|
+| `data`     | 담당자와 협의한 값 |
+
+* 담당자와 협의된 매체만 사용한다. (SDK 5.6.1 이상)
 
 <br/>
 
